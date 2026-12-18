@@ -236,10 +236,10 @@ namespace Editor
         : AzQtApplication(argc, argv)
         , m_stylesheet(new AzQtComponents::O3DEStylesheet(this))
     {
-        setWindowIcon(QIcon(":/Application/res/o3de_editor.ico"));
+        setWindowIcon(QIcon(":/Application/res/xr_engine.ico"));
 
         // set the default key store for our preferences:
-        setApplicationName("O3DE Editor");
+        setApplicationName("XR Engine Editor");
 
         installEventFilter(this);
 

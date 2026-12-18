@@ -101,7 +101,7 @@
            <item>
             <widget class="QLabel" name="label_3">
              <property name="text">
-              <string>O3DE Editor</string>
+				 <string>XR Engine Editor</string>
              </property>
             </widget>
            </item>
@@ -276,7 +276,7 @@
               </size>
              </property>
              <property name="text">
-              <string>O3DE Editor</string>
+              <string>XR Engine Editor</string>
              </property>
             </widget>
            </item>
@@ -312,7 +312,7 @@
            <item>
             <widget class="QLabel" name="m_transparentAgreement">
              <property name="text">
-              <string>&lt;a href=&quot;https://www.o3debinaries.org/license&quot;&gt;Terms of Use&lt;/a&gt;</string>
+				 <string>&lt;a href=&quot;https://xrgameengine.blogspot.com/2026/12/xr-engine-1.html&quot;&gt;Terms of Use&lt;/a&gt;</string>
              </property>
              <property name="textFormat">
               <enum>Qt::RichText</enum>

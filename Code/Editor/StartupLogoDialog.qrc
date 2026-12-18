@@ -1,6 +1,6 @@
 <RCC>
-    <qresource prefix="/StartupLogoDialog">
-        <file>o3de_logo.svg</file>
-        <file>splashscreen_background.png</file>
-    </qresource>
+	<qresource prefix="/StartupLogoDialog">
+		<file>xr_engine_logo.svg</file>
+		<file>xr_engine_splash.png</file>
+	</qresource>
 </RCC>

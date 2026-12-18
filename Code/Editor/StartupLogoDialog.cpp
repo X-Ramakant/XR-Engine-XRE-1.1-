@@ -33,7 +33,7 @@ CStartupLogoDialog::CStartupLogoDialog(
 
     // Prepare background image
     m_backgroundImage = AzQtComponents::ScalePixmapForScreenDpi(
-        QPixmap(QStringLiteral(":/StartupLogoDialog/splashscreen_background.png")),
+        QPixmap(QStringLiteral(":/StartupLogoDialog/xr_engine_splash.png")),
         screen(),
         QSize(EnforcedWidth, EnforcedHeight),
         Qt::IgnoreAspectRatio,
@@ -46,7 +46,7 @@ CStartupLogoDialog::CStartupLogoDialog(
     case Loading:
         setWindowFlags(Qt::Dialog | Qt::FramelessWindowHint | Qt::NoDropShadowWindowHint);
         m_ui->m_pages->setCurrentIndex(0);
-        setWindowTitle(tr("Starting Open 3D Engine Editor"));
+        setWindowTitle(tr("Starting XR Engine Editor"));
         m_ui->m_TransparentConfidential->setObjectName("copyrightNotice");
         m_ui->m_TransparentConfidential->setTextFormat(Qt::RichText);
         m_ui->m_TransparentConfidential->setText(richTextCopyrightNotice);
@@ -67,8 +67,8 @@ CStartupLogoDialog::CStartupLogoDialog(
         break;
     }
 
-    // Draw the Open 3D Engine logo from svg
-    m_ui->m_logo->load(QStringLiteral(":/StartupLogoDialog/o3de_logo.svg"));
+    // Draw the XREngine logo from svg
+    m_ui->m_logo->load(QStringLiteral(":/StartupLogoDialog/xr_engine_logo.svg"));
 }
 
 CStartupLogoDialog::~CStartupLogoDialog()
